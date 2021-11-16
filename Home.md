@@ -51,6 +51,7 @@ Tips:
 - Click on Categories panel, to Open all categories.
 - Click on History panel, to Clear history.
 - Click on Pages panel, to To first page.
+- You can use HotKey for History: Back(Default 'Backspace') and Shift + Back.
 
 ### Config Button
 
