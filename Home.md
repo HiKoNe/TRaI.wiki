@@ -62,9 +62,13 @@ Show Config Panel
 
 Usage:
 - Show Item ID:
+![image](https://i.ibb.co/jwZGnBg/image.png)
 
 - Show Mod Name:
+![image](https://i.ibb.co/LPpChH2/image.png)
 
 - Number Items in Width:
+![image](https://i.ibb.co/TT3Z3Rm/image.png)
 
 - Number Items in Height:
+![image](https://i.ibb.co/5xDTYgM/image.png)
