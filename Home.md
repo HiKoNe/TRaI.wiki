@@ -21,7 +21,7 @@ Usage:
 
 Tips:
 - Press Shift and click to Inver Recipe <-> Usage.
-- U can use HotKeys for Usage(Default 'U') and Recipe(Default 'R') on any hover Item.
+- You can use HotKeys for Usage(Default 'U') and Recipe(Default 'R') on any hover Item.
 
 ### Recipes Button
 
